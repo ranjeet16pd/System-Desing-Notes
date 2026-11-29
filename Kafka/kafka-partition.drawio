@@ -1,0 +1,64 @@
+<mxfile host="drawio-plugin" modified="2026-11-29T12:54:11.172Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="uFIptiWSemnLbF8H_vvh" type="embed">
+  <diagram id="EcJF9o34_ngJ4__hpfJx" name="Page-1">
+    <mxGraphModel dx="1952" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="439" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-100" y="210" width="400" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="427" value="" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-80" y="310" width="360" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="429" value="Partition : 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="431" value="Partition : 1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="432" value="Partition : 2" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="480" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="434" value="Partition : 3" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="470" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="435" value="TOPIC : RIDER_UPDATES" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="280" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="440" value="KAKFA-CLUSTER" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="180" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="441" value="SO we decide here to produces our message to a particualar TOPIC and also wo message kis partiion m jayege we can also define it . if we do not define it then&amp;nbsp; zookeper automaticlay put the message in any partition&amp;nbsp;" style="whiteSpace=wrap;html=1;aspect=fixed;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-470" y="330" width="230" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="442" value="Producer" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-415" y="298" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="444" value="Text" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="430" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="446" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.01;entryY=0.515;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="441" target="439">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="447" value="" style="ellipse;whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="430" y="320" width="485" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="448" value="Consumer Group" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="622.5" y="280" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="451" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.002;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="439" target="447">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="452" value="C1" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="390" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="455" value="C2" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="380" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="456" value="&lt;h1&gt;Consumer Group&lt;/h1&gt;&lt;p&gt;1. one consumer group have a multple consumer that is associated with partition&lt;/p&gt;&lt;p&gt;2.In a consumer group . if no of consumer &amp;gt; partions then some comsumer still idle&lt;/p&gt;3.A single Kafka topic can indeed be read by multiple independent consumer groups simultaneously. While the video mentions &lt;span style=&quot;margin: 0px; padding: 0px; border: 0px; background: rgb(255, 255, 255); font-family: Roboto, Arial, sans-serif; font-size: 14px; line-height: 2rem; color: rgb(15, 15, 15);&quot;&gt;auto-balancing&lt;/span&gt;&lt;span style=&quot;color: rgb(15, 15, 15); font-family: Roboto, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt; as a core Kafka feature, it notes that this balancing happens at the &lt;/span&gt;&lt;span style=&quot;margin: 0px; padding: 0px; border: 0px; background: rgb(255, 255, 255); font-family: Roboto, Arial, sans-serif; font-size: 14px; line-height: 2rem; color: rgb(15, 15, 15);&quot;&gt;group level&lt;/span&gt;&lt;span style=&quot;color: rgb(15, 15, 15); font-family: Roboto, Arial, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;p&gt;&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="485" y="550" width="435" height="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
