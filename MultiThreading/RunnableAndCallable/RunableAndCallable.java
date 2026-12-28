@@ -7,12 +7,15 @@ public class RunableAndCallable {
 
 
     public static void main(String[] args) {
-        RunableTask runableTask = new RunableTask();
-        CallAbleTask callAbleTask = new CallAbleTask();
+
         ExecutorService executorService = Executors.newFixedThreadPool(2);
 
-        executorService.submit(runableTask);
-         executorService.submit(callAbleTask);
+        executorService.submit(() -> {
+            System.out.println("Hello World from Callable");
+        });
+        executorService.submit(() -> {
+            System.out.println("Hello World from RunnableAndCallable");
+        });
     }
 
 
