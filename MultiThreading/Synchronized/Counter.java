@@ -4,7 +4,7 @@ public class Counter {
 
     int counter;
 
-    Counter() {
+    public Counter() {
         counter = 0;
 
     }
